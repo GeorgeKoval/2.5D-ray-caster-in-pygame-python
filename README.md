@@ -19,6 +19,6 @@ A simple 2.5D ray caster with billboards (images that follow your camera's posit
   * The controller -  creates a small window if focused will listen to WASD to change the coordinates of the second player
 
   ### test.txt:
-  * The storage -  allows **test.py** to write 2nd player coordinates onto it and allows **main.py** to read the 2nd player coordinates to move the bildboard
+  * The storage -  allows **test.py** to write 2nd player coordinates onto it and allows **main.py** to read the 2nd player coordinates to move the billboard
 
 ![Screenshot of how it looks](image.png)
